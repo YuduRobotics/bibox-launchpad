@@ -341,7 +341,7 @@ esp32s3 = "playcomputer-iot/PC1.0.12.1-iot-dev.20261116-152829/PLAYCOMPUTER-IOT-
 chipsets = ["ESP32S3"]
 
 [ZING_BODY_TEST.image]
-esp32s3 = "zing_body_test/T1.0-dev.20261201-143452/zing_body_test-Standard-T1.0-dev.20261201-143452.bin"
+esp32s3 = "zing_body_test/T1.0-dev.20261201-201731/zing_body_test-Standard-T1.0-dev.20261201-201731.bin"
 
 [ZING_HEAD_TEST]
 chipsets = ["ESP32S3"]
