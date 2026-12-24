@@ -353,4 +353,4 @@ esp32s3 = "zing_head_test/T1.0-dev.20261201-201731/zing_body_test-Standard-T1.0-
 chipsets = ["ESP32S3"]
 
 [AI1_V2.image]
-esp32s3 = "ai1_v2/AI1.0.0.0-dev.20261223-192504/Ai1_v2-Latest-AI1.0.0.0-dev.20261223-192504.bin"
+esp32s3 = "ai1_v2/AI1.0.0.0-dev.20261224-184044/Ai1_v2-Latest-AI1.0.0.0-dev.20261224-184044.bin"
